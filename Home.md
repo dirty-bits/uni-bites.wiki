@@ -39,7 +39,8 @@ npm run dev
 ```
 
 # TODO
+ * Project Description
  * Database setup
- * RestApi
- * Adding a new component
+ * Adding new Objects [RestApi]
+ * Adding a new components [Angular]
 
